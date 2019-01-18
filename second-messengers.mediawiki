@@ -1,0 +1,88 @@
+=== G proteins and G Protein Coupled Receptors ===
+
+you have your G-protein bound receptor AKA 7-transmembrane receptors. these wiggly bois go through the cell neuronal membrane seven times. 34% of FDA-approved drugs target GPCRs. the archetypical one is adrenergic receptors, but also serotonin (except 5-HT3), dopamine, muscarinic acetycholine recepors, histamine, melatonin, cannabidinoid, estrogen, opioid, orexin, oxytocin, and metabotropic glutamate receptors.
+
+your inactivated GPCR is coupled to a G protein with three subunits linked together: \alpha, \beta, and \gamma. the \alpha subunit contains guanoside diphosphate (GDP). when a ligand binds to the receptor, the wiggly part undergoes conformational change and makes the G<sub>\alpha</sub> subunit swap GDP for guanoside triphosphate (GTP). this makes the G<sub>\alpha</sub> subunit dissociate from the receptor and the \beta and \gamma subunits and activate the effector. 
+
+there's different G<sub>\alpha</sub> subunits that use different effectors to use different second messengers.
+
+regardless of what it does, after the the G<sub>\alpha</sub> subunit activates its effector, the bound GTP gets hydrolyzed into GDP, G<sub>\alpha</sub> re-associates with G<sub>\beta</sub> and G<sub>\gamma</sub>. if you effectored hard and long enough and the right pattern of calcium and NMDA occured, then you end up with G protein kinases (GRK) that come and attach phosphate groups to the receptor. after that beta-arrestins come and attach to the phosphate groups, and polar forces suck the receptor into inside the neuron (internalize it into the cytosol). this kills the receptor activation. you will go to action potential today.
+
+
+== FOUR CLASSES OF SECOND MESSENGERS ==
+
+   - cyclic nucleotides (cAMP, cGMP)
+   - membrane (phospho)lipid derivitives (PIP/PIP2/PIP3, DAG, IP3)
+   - Ca2+
+   - NO, CO
+
+
+
+=== cAMP === 
+
+there are different types of G<sub>\alpha</sub> subunits. the ones that act on cAMP are:
+
+  * G<sub>\alphas</sub>, which **s**timulates **a**denylyl cyclase to increase cAMP
+  * G<sub>\alphai/o</sub> which **i**nhibits **A**denylyl cyclase to decrease cAMP
+
+cAMP activates protein kinase A which phosphorylizes target proteins or binds to "cAMP response element binding protein", and that protein complex regulates gene transcription.
+
+for example, when glucagon binds to glucagon receptors, we have the whole thing with the G<sub>\alphas</sub> protein subunits which activates adenylyl cyclase which makes cAMP which binds to and activates Protein Kinase A which phosphorylizes Phosphorylase Kinase (which phosphorylates glycogen  phosphorylase, which stimulates glycogen breakdown) and Glycogen  synthase (which inhibits conversion of glucose to glycogen)
+
+
+to recap, an example of signal cascade could be **ligand -> G<sub>\alphas</sub dissociation from the other subunits -> adenylyl cyclase stimualtion -> increased cAMP -> PKA activation -> protein phosphorylation -> altered gene transcription**
+
+
+=== cGMP ===
+
+
+nitric oxide activates guanylyl cyclase, which incerases cyclic guanosine monophosphate
+
+
+
+=== phospholipids ===
+
+
+in addition to the G proteins that affect cAMP, there's also G proteins that affect phospholipases. the most popular one is G<sub>aq</sub> which usually activates phospholipase C (PLC), but sometimes instead activates phospholipase A2  (PLA2)
+
+
+before any of that happens, you have phosphatidylinostil. it's a phospholipid. PI kinase makes it into PIP, PIP kinase makes it into PIP2.
+
+
+==== PLC ====
+
+If G<sub>\alphaq</sub> activated phospholipase C, it unstaples PIP2 into DAG and IP3.
+
+IP3 releases the neuron's internal Ca2+ (Ca2+ is stored in the endoplasmic riticulum) into the neuron's internal soup (cytosol). 
+
+DAG together with Ca2+ activate protein kinase C (PKC), which phosphorylates different proteins in the same way as PKA would, and similarly affects gene transcription. 
+
+HOWEVER! DAG lipase is a thing, and that will show up and turn your DAG into arachidonic acid (discussed further below). 
+
+So a simplification of a typical signal cascade might be ** 5-HT -binds to 5-HTR2A -> G<sub>\alphaq </sub> dissociates -> PLC is activated -> PLC cleaves PIP2 into IP3 and DAG -> IP3 increases cytosolic Ca2+ -> Ca2+ and DAG activate PKC -> PKC phosphorylates target proteins, altering gene transcription **
+
+
+==== PLA2 ====
+
+HOWEVER when you throw LSD or something at it in a mGluR2 heterodimer, then G<sub>\alphaq </sub> instead activates phospholipase A2 (PLA2) which will cleave the fatty acid of the phospholipids (e.g. them omega-3 and omega-6, not just PIP2) into arachidonic acid (AA) and other stuff. 
+
+AA is usually bad because COX-2 turns it into prostglandins or 5-LOX turns it into leukotrienes. 
+
+however, the AA leading the inflammatory cascade is usually synthesized by low-molecular-weight secretory PLA2 (sPLA2) and is released from white blood cells. 
+
+in the brain, it's synthesized by group IVA cytosolic PLA2 (cPLA2) and is released from neurons. in that context it has its own excitatory effects (perhaps diffusing outside of the usual synaptic circuits and just making all of the nearby neurons more excitable regardless of wiring? speculation on my part)  
+
+finally, it's also involved in the synthesis of the endocannabidinoid anandamide (AEA) (n-acyltransferanse staples it to cephalin (whatever that is) to make NAPE which most phosphilophase immediately turn into AEA, and then fatty acid amine hydrolase (FAAH) pretty quickly unstaples back into AA and ethanolamine. 
+
+(also this is where paracematol does shit and also the fucking reuptake transporter for 2-AG and AEA is **heat shock protein**  which is absolutely bonkers and makes me wonder about endocannabidinoid/eiscanoid dynamics in autism)
+
+(also fucking guineensine from black pepper (NOT pepperidine) inhibits AEA reuptake??))
+
+
+== Ca2+ == 
+
+binds to an effector molecule such as an enzyme and activates it
+
+binds to something like calmodulin, which increases its affinity for effector molecules. when activates colmodulin causes contraction of smooth muscles
+
+basically transcribing https://www.slideshare.net/damarisb/second-messenger-system here 
