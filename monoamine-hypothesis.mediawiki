@@ -4,17 +4,17 @@ my point is that although psychaedelics and SSRIs use the same systems and inter
 
 ==psychs==
 LSD exhibits functional selectivity at the 5-HT2A and 5HT2C receptors in that it activates the signal transduction enzyme phospholipase A2 instead of activating the enzyme phospholipase C as the endogenous ligand serotonin does. 
-[[https://www.ncbi.nlm.nih.gov/pubmed/16803859|Functional selectivity and classical concepts of quantitative pharmacology]]
+[[Functional selectivity and classical concepts of quantitative pharmacology|https://www.ncbi.nlm.nih.gov/pubmed/16803859]]
 
 5-HT2AR-mGluR2 complex is necessary for the neuropsychological responses induced by hallucinogens.
-[[https://www.ncbi.nlm.nih.gov/pubmed/21276828|Metabotropic glutamate mGlu2 receptor is necessary for the pharmacological and behavioral effects induced by hallucinogenic 5-HT2A receptor agonists.]]
+[[Metabotropic glutamate mGlu2 receptor is necessary for the pharmacological and behavioral effects induced by hallucinogenic 5-HT2A receptor agonists.|https://www.ncbi.nlm.nih.gov/pubmed/21276828]]
 
 ==antidepressants==
 The therapeutic effects of monoaminergic antidepressants and ketamine ... may be mediated by increased AMPA to NMDA throughput in critical neuronal circuits. ... monoaminergic antidepressants work indirectly and gradually
-[[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4234070|Enhancing AMPA to NMDA throughput as a convergent mechanism for antidepressant action]]
+[[Enhancing AMPA to NMDA throughput as a convergent mechanism for antidepressant action|https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4234070]]
 
 antidepressants recover the negative effects of glucocorticoids on neural precursor cells indirectly via the neuron–noradrenaline–CREB pathway and/or the astrocytes–FGF2 pathway. Interestingly, although common antidepressants work as inhibitors of monoamine transporters, the BDNF–mTOR pathway and the astrocytes–FGF2 pathway may be monoamine-independent. This suggests the possibility that antidepressants may have unknown target proteins other than monoamine transporters in their action mechanisms.
-[[http://onlinelibrary.wiley.com/doi/10.1111/pcn.12604/full|Neural basis of major depressive disorder: Beyond monoamine hypothesis]]
+[[Neural basis of major depressive disorder: Beyond monoamine hypothesis|http://onlinelibrary.wiley.com/doi/10.1111/pcn.12604/full]]
 
 
 
