@@ -1,4 +1,4 @@
-=== G proteins and G Protein Coupled Receptors ===
+== G proteins and G Protein Coupled Receptors ==
 
 you have your G-protein bound receptor AKA 7-transmembrane receptors. these wiggly bois go through the cell neuronal membrane seven times. 34% of FDA-approved drugs target GPCRs. the archetypical one is adrenergic receptors, but also serotonin (except 5-HT3), dopamine, muscarinic acetycholine recepors, histamine, melatonin, cannabidinoid, estrogen, opioid, orexin, oxytocin, and metabotropic glutamate receptors.
 
