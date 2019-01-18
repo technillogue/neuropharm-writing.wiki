@@ -8,10 +8,12 @@ tl;dr
    * motivation/movement is slow/tonic
    * learning is fast/phasic dopamine spikes  (this is what we used to think)
 * drake yes: 
-* meaning is stored in the dopamine-releasing terminals: actually releasing dopamine is motivation, firing is learning 
-* maybe she’s born with it, maybe it's modulated by striatal cholinergic (M4) interneurons (also amygalda and maybe GABA)
-* overall, RELEASED dopamine means “we should spend a limited resource”. high dopamine = low threshold to spend a resource, low dopamine = high threshold 
-* different parts of the brain manage different resources (time, attention, working memory, glucose, etc).
+  * meaning is stored in the dopamine-releasing terminals: actually releasing dopamine is motivation, firing is learning
+  * maybe she’s born with it, maybe it's modulated by striatal cholinergic (M4) interneurons (also amygalda and maybe GABA)
+  * overall, RELEASED dopamine means “we should spend a limited resource”. high dopamine = low threshold to spend a resource, low dopamine = high threshold 
+  * different parts of the brain manage different resources (time, attention, working memory, glucose, etc).
+
+
 except that’s not really right
 * dopaminergic neurons cause plasticity (learning, RPE) and excitability (motivation, value prediction)
 * the amygdala and sometimes CINs can determine dopamine release independantly of neuron firing―so they do rapidly determine or modulate target neuron excitation, value prediction, and motivaiton
