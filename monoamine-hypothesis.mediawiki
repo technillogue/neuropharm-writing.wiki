@@ -14,7 +14,7 @@ The therapeutic effects of monoaminergic antidepressants and ketamine ... may be
 [[Enhancing AMPA to NMDA throughput as a convergent mechanism for antidepressant action|https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4234070]]
 
 antidepressants recover the negative effects of glucocorticoids on neural precursor cells indirectly via the neuron–noradrenaline–CREB pathway and/or the astrocytes–FGF2 pathway. Interestingly, although common antidepressants work as inhibitors of monoamine transporters, the BDNF–mTOR pathway and the astrocytes–FGF2 pathway may be monoamine-independent. This suggests the possibility that antidepressants may have unknown target proteins other than monoamine transporters in their action mechanisms.
-[[Neural basis of major depressive disorder: Beyond monoamine hypothesis|http://onlinelibrary.wiley.com/doi/10.1111/pcn.12604/full]]
+[[http://onlinelibrary.wiley.com/doi/10.1111/pcn.12604/full|Neural basis of major depressive disorder: Beyond monoamine hypothesis]]
 
 
 
