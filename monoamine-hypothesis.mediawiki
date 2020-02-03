@@ -14,16 +14,17 @@ The therapeutic effects of monoaminergic antidepressants and ketamine ... may be
 [[Enhancing AMPA to NMDA throughput as a convergent mechanism for antidepressant action|https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4234070]]
 
 antidepressants recover the negative effects of glucocorticoids on neural precursor cells indirectly via the neuron–noradrenaline–CREB pathway and/or the astrocytes–FGF2 pathway. Interestingly, although common antidepressants work as inhibitors of monoamine transporters, the BDNF–mTOR pathway and the astrocytes–FGF2 pathway may be monoamine-independent. This suggests the possibility that antidepressants may have unknown target proteins other than monoamine transporters in their action mechanisms.
-[[http://onlinelibrary.wiley.com/doi/10.1111/pcn.12604/full|Neural basis of major depressive disorder: Beyond monoamine hypothesis]]
+[[Neural basis of major depressive disorder: Beyond monoamine hypothesis|http://onlinelibrary.wiley.com/doi/10.1111/pcn.12604/full]]
 
 
 
-[[https://www.ncbi.nlm.nih.gov/pubmed/12907793|Requirement of hippocampal neurogenesis for the behavioral effects of antidepressants]]
+[[Requirement of hippocampal neurogenesis for the behavioral effects of antidepressants|https://www.ncbi.nlm.nih.gov/pubmed/12907793]]
+
   * chronic stress and HPA dysregulation causes hippocampal atrophy and inhibition of neurogenesis which further breaks HPA negative feedback
   * meaning the onset period for antidepressants is actually the time it takes for new neurons to grow rather than 5-HT tolerance (so [[NSI-189]] and [[dihexa]] (neurogenetics) have more theoretical backing as antidepressants than they're given credit)
   * **so the pathway is: antidepressant → weird shit (“matrix metalloproteinases/receptor tyrosine kinases-extracellular signal-regulated kinases-early growth response 1 pathway”) → increased fibroblast growth factor 2 (specifically FGF2 is the crucial one and not BDNF!) → increased survival of immature new cells → hippocampal atrophy from unescapable stress is attentuated → HPA dysregulation is fixed**
-  * https://i.imgur.com/oEFnFrx.png
+  * [[https://i.imgur.com/oEFnFrx.png]]
 
 
 BDNF-TrkB signaling
-https://www.wikipathways.org/index.php/Pathway:WP3676
+[[https://www.wikipathways.org/index.php/Pathway:WP3676]]
